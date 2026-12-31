@@ -8,7 +8,7 @@ Portfolio website for Steven's apps:
 - **Taleb Go** — student study organiser for Egypt
 - **Baladna** — community project for Egypt, starting in Port Said (in progress)
 
-Live site: https://stevegit22.github.io/steven-apps/
+Live site: https://stevegit22.github.io/canalbyte-labs/
 
 ## Contact
 
